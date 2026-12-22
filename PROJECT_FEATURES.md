@@ -6,3 +6,7 @@
 This task involves implementing and updating Feature 4 according to the project specifications. 
 **Status: Implemented** 
  
+## feature/5: Implement User Login Page
+This task involves creating a login form component with email and password fields, including validation and error handling.
+**Status: Implemented**
+
