@@ -2,3 +2,7 @@
 ## F1: Log In
 ## F3: Profile
 ##F-2:File Update
+## Feature 4: Updated Feature 4 
+This task involves implementing and updating Feature 4 according to the project specifications. 
+**Status: Implemented** 
+ 
